@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0d33'/%3E%3Cpath d='M16 5 L24 16 L16 27 L8 16 Z' fill='%23ffd76a'/%3E%3C/svg%3E">
+<title>LUMEN DRIFT — a lantern-moth arcade harvest</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070818;
+    min-height: 100%;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #e8ecff;
+  }
+  .stage {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 18px 12px 8px;
+  }
+  h1 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    letter-spacing: 0.22em;
+    font-weight: 800;
+    color: #ffd76a;
+  }
+  h1 span { color: #8fd8ff; letter-spacing: 0.08em; }
+  .tag {
+    margin: 0 0 12px;
+    font-size: 13px;
+    color: #9aa3c7;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    background: #0a0c26;
+    box-shadow: 0 0 0 1px #23264d, 0 18px 60px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+    touch-action: none;
+  }
+  .hints {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin: 12px 2px 0;
+    font-size: 13px;
+    color: #b9c0e0;
+  }
+  .hints b { color: #ffd76a; font-weight: 700; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <h1>LUMEN <span>DRIFT</span></h1>
+    <p class="tag">Pilot a lantern-moth through the ember fall. Harvest light, graze the void, do not touch it.</p>
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div class="hints">
+      <span><b>Move</b> mouse or WASD / arrows</span>
+      <span><b>Start / restart</b> Enter or click, R after game over</span>
+      <span><b>Pause</b> P</span>
+      <span><b>Sound</b> M</span>
+      <span>Gold shards score &times; combo &middot; grazing a void orb pays +25 &middot; shards caught beside an orb pay double</span>
+    </div>
+  </div>
+  <script type="module" src="./src/boot.js"></script>
+</body>
+</html>
